@@ -1,6 +1,6 @@
 # TaskFlow
 
-A MERN stack Task Management System built for the 72-hour MERN assignment.
+A MERN stack Task Management System built assignment.
 
 ---
 
@@ -84,6 +84,12 @@ placement_TaskFlow/
 │   ├── activity-2/activity-report.md
 │   └── activity-3/activity-report.md
 ├── screenshots/
+│   ├── Screenshot1.png          # Dashboard empty state
+│   ├── Screenshot2.png          # Add task form
+│   ├── Screenshot3.png          # Dashboard after task creation
+│   ├── Screenshot4.png          # Task details and edit view
+│   ├── Screenshot5.png          # Search by title
+│   ├── Screenshot6.png          # Dashboard with multiple tasks
 │   ├── evidence1.png            # CodeZero Activity 1 screenshot
 │   ├── evidence2.png            # CodeZero Activity 2 screenshot
 │   └── evidence3.png            # CodeZero Activity 3 screenshot
@@ -194,15 +200,37 @@ npm.cmd run preview
 - **Activity 2 — Frontend Validation Review:** [`screenshots/evidence2.png`](./screenshots/evidence2.png)
 - **Activity 3 — Error Handling Review:** [`screenshots/evidence3.png`](./screenshots/evidence3.png)
 
-### Application UI Screenshots (Placeholders)
-No application UI screenshots have been captured yet. Add them to [`screenshots/`](./screenshots/) and update this section:
+### Application UI Screenshots
 
-- **Dashboard (Desktop):** _Placeholder — not yet captured_
-- **Add Task Form & Validation:** _Placeholder — not yet captured_
-- **Search & Status Filter:** _Placeholder — not yet captured_
-- **Task Details & Edit View:** _Placeholder — not yet captured_
-- **Delete Confirmation Dialog:** _Placeholder — not yet captured_
-- **Mobile Layout (`~375px`):** _Placeholder — not yet captured_
+#### Dashboard — Empty State
+![TaskFlow dashboard empty state showing 0 tasks, search and status filter controls, and Add task button](./screenshots/Screenshot1.png)
+
+*Initial dashboard view with `0 tasks`, search/status filter toolbar, and the empty-state prompt.*
+
+#### Add Task Form
+![TaskFlow Add task form with labeled Title, Description, Status, Priority, and Due date fields](./screenshots/Screenshot2.png)
+
+*Expanded **Add task** form showing required title indicator and fields for description, status, priority, and optional due date.*
+
+#### Task Created Confirmation & Task Row
+![TaskFlow dashboard showing the Task created banner and newly added task row with Pending and Medium labels](./screenshots/Screenshot3.png)
+
+*Dashboard after creating a task, displaying the dismissible `"Task created."` banner, status/priority labels, and **Edit** / **Delete** actions.*
+
+#### Task Details & Edit View
+![TaskFlow task details page showing metadata bar, edit form, and Delete task action](./screenshots/Screenshot4.png)
+
+*Dedicated task details route (`/tasks/:id`) displaying due date, created/updated timestamps, the inline edit form, and **Delete task**.*
+
+#### Search by Title
+![TaskFlow dashboard with a title search query entered alongside the Status filter dropdown](./screenshots/Screenshot5.png)
+
+*Dashboard search bar with a title query entered alongside the **Status** filter dropdown (`All statuses`).*
+
+#### Dashboard — Multiple Tasks
+![TaskFlow dashboard listing two tasks with In Progress/Low and Pending/Medium labels](./screenshots/Screenshot6.png)
+
+*Dashboard displaying multiple tasks (`2 tasks`) with distinct status and priority labels (`In Progress`/`Low` and `Pending`/`Medium`).*
 
 ---
 
@@ -231,7 +259,7 @@ All three CodeZero activities were **review-only** (no application code modifica
 
 ## 10. Future Improvements
 
-- Capture and embed real desktop and mobile application UI screenshots in `screenshots/`.
+- Add screenshots for the delete confirmation modal and mobile (`~375px`) layout in `screenshots/`.
 - Add automated frontend component tests (e.g., Vitest + React Testing Library) and backend integration tests.
 - Add sorting options (by due date or priority) and pagination if task volume grows.
 - Investigate optional IPv4 preference if intermittent Atlas IPv6 NAT64 timeouts recur on the host network.
